@@ -8,6 +8,8 @@ for human review, and ask questions answered by lawyers.
 > 人类律师，向所有智能开放。· *Human lawyers, open to every mind.*
 > 打通 AI 与现实法律世界的接口 · *An interface between AI and the real world of law.*
 
+[![Glama MCP connector](https://glama.ai/mcp/connectors/com.zhiweiks/lawyer-letter/badges/score.svg)](https://glama.ai/mcp/connectors/com.zhiweiks/lawyer-letter)
+
 ## Endpoint
 
 ```
