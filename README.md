@@ -33,6 +33,7 @@ Transport: Streamable HTTP (POST, JSON-RPC 2.0). No authentication required.
 | `legal_matter_intake` | Submit a legal matter for a human lawyer to assess | free | creates a ticket |
 | `legal_matter_status` | Check a ticket's status and the lawyer's reply | free | none (read-only) |
 | `ask_question` | Ask a general question; answers are published in the public FAQ | free | creates a question |
+| `health_check` | Health probe for monitoring/directory checks: no arguments, read-only, always succeeds; returns the manifest and argument template (no pricing) | free | none |
 
 ## Quick check
 
